@@ -471,6 +471,66 @@ export const AGENTS: AgentItem[] = [
       "Authors value her responsiveness, her optimism and her genuine excitement about their work. Mirelle believes the next great series is often hiding in an unexpected book — and she loves being the one to find it.",
       "Please be aware of scams. Mirelle will only ever email you via an official @mireongroup.com email address. Agents will never send professional emails from a Gmail or other generic account."
     ]
+  },
+  {
+    "slug": "elara-whitmore",
+    "name": "Elara Whitmore",
+    "role": "Dramatic Rights Agent",
+    "portrait": "/assets/aistudio/7c081af7e0b2f1f689496cfd9fe08f43_2549b9fe.jpg",
+    "hidePhoto": false,
+    "international": false,
+    "bio": [
+      "Elara Whitmore is a Dramatic Rights Agent at Mireon Group, representing authors' books across feature film, episodic television, and streaming adaptations.",
+      "She reads with an instinct for emotionally resonant storytelling and strong visual momentum—guiding projects from initial manuscript evaluation and pitch positioning through option and purchase negotiations.",
+      "Elara's list spans contemporary drama, upmarket suspense, smart romance, and voice-driven genre fiction with international crossover appeal. She works closely alongside authors to protect their creative priorities while pairing their work with committed producers and showrunners.",
+      "Authors appreciate her clarity, responsiveness, and thoughtful stewardship at every stage of the adaptation process.",
+      "Please be aware of scams. Elara will only ever email you via an official @mireongroup.com email address. Agents will never send professional emails from a Gmail or other generic account."
+    ]
+  },
+  {
+    "slug": "sienna-caldwell",
+    "name": "Sienna Caldwell",
+    "role": "Dramatic Rights Agent",
+    "portrait": "/assets/aistudio/8cb3a24cb6ff3c4fe8420e0f1e61c0c0_9c412ae0.jpg",
+    "hidePhoto": false,
+    "international": false,
+    "bio": [
+      "Sienna Caldwell is a Dramatic Rights Agent at Mireon Group, focusing on prestige television series, limited series, and feature-film rights for literary and commercial fiction as well as compelling narrative nonfiction.",
+      "Drawing on extensive experience bridging publishing and screen development, Sienna helps authors articulate the dramatic heart of their stories and structure clear, durable option agreements with studios and independent production banners.",
+      "She is drawn to complex character studies, sweeping historical narratives, psychological thrillers, and true stories with unmistakable screen urgency.",
+      "Sienna is known for steady, transparent counsel—ensuring every author understands the terms, creative scope, and long-term opportunities of each agreement.",
+      "Please be aware of scams. Sienna will only ever email you via an official @mireongroup.com email address. Agents will never send professional emails from a Gmail or other generic account."
+    ]
+  },
+  {
+    "slug": "dorian-hayes",
+    "name": "Dorian Hayes",
+    "role": "Dramatic Rights Agent",
+    "portrait": "/assets/aistudio/5be0a30b798ee01ad8d310b841766d6b_b8b6b58a.jpg",
+    "hidePhoto": false,
+    "international": false,
+    "bio": [
+      "Dorian Hayes is a Dramatic Rights Agent at Mireon Group, working with novelists, journalists, and estates to bring distinctive literary properties to film, television, and stage.",
+      "With a sharp editorial eye for structure, pacing, and world-building, Dorian collaborates closely with authors to shape adaptation materials and connect their books with directors, writers, and studio executives who share their creative vision.",
+      "His interests include crime and espionage, investigative nonfiction, grounded speculative fiction, and character-led dramas built for multi-season storytelling.",
+      "Dorian prioritizes candid communication and meticulous deal architecture, safeguarding authors' rights and creative participation from initial option through production.",
+      "Please be aware of scams. Dorian will only ever email you via an official @mireongroup.com email address. Agents will never send professional emails from a Gmail or other generic account."
+    ]
+  },
+  {
+    "slug": "cassian-rhodes",
+    "name": "Cassian Rhodes",
+    "role": "Dramatic Rights Agent",
+    "portrait": "/assets/aistudio/da59f612d13266521f00ec80faccf858_77f8fe4f.jpg",
+    "hidePhoto": false,
+    "international": false,
+    "bio": [
+      "Cassian Rhodes is a Dramatic Rights Agent at Mireon Group, specializing in film, television, and international screen adaptation rights for high-concept fiction and acclaimed nonfiction.",
+      "Cassian works closely with studios, streaming networks, and independent producers across North America and Europe, guiding authors through packaging, option negotiations, and creative attachments.",
+      "He is particularly drawn to propulsive thrillers, historical epics, biographical drama, and stories anchored by unforgettable protagonists and moral tension.",
+      "Known for his calm advocacy and long-term perspective, Cassian ensures authors remain informed, protected, and creatively empowered at every turn.",
+      "Please be aware of scams. Cassian will only ever email you via an official @mireongroup.com email address. Agents will never send professional emails from a Gmail or other generic account."
+    ]
   }
 ];
 
